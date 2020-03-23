@@ -1,5 +1,3 @@
-# Code Contribution and Maintenance Guide
-
 ## Quick Start
 
 The project requires:
