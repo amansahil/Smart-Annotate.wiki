@@ -8,7 +8,7 @@ Smart annotate is a simple lightweight dataset labelling tool made with QT and C
 
 [How to run ?]()
 
-[Contribution Guide]()
+[Code Contribution and Maintenance Guide]()
 
 [Code Style Guide]()
 
