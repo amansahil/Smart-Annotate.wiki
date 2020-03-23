@@ -1,1 +1,35 @@
-Coming Soon
+Please ensure all software requirements are metioned on the [Quick Start](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#quick-start) section of the contribution guide are met.
+
+## Running the code using the terminal
+### Building binaries
+If you don't have a `BUILD` folder in the root directory run the following command.
+
+```shell
+mkdir BUILD
+```
+To build the binaries run the following commands in the `BUILD` folder.
+
+```shell
+cd BUILD
+qmake -o Makefile ../SRC/SRC.pro -spec linux-g++ CONFIG+=qtquickcompiler
+```
+
+### Compiling Binaries
+
+To compile the binaries run the following command in the `BUILD` folder.
+
+```shell
+make
+```
+
+### Running the app 
+
+To run the app run the following command in the `BUILD` folder.
+
+```shell
+./SRC
+```
+
+## Running the code using QT creator
+
+If you have QT creator installed simply open the `SRC.pro` folder in the `SRC` directory
