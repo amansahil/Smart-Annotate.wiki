@@ -1,4 +1,4 @@
-Here are some features and improvements we are planning to add to Smart Annotate. To help us work on these, read the [contribution guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md) to learn how to get started. To suggest new features read the [Suggesting a feature or enhancement](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#suggesting-a-feature-or-enhancement) section of the [contribution guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md)
+Here are some features and improvements we are planning to add to Smart Annotate. To help us work on these, read the [contribution guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md) to learn how to get started. To suggest new features read the [Suggesting a feature or enhancement](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#suggesting-a-feature-or-enhancement) section of the [contribution guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md).
 
 ### More file support
 
