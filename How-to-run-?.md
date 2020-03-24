@@ -31,5 +31,6 @@ To run the app run the following command in the `BUILD` folder.
 ```
 
 ## Running the code using QT creator
+![Open](https://user-images.githubusercontent.com/33552991/77384686-ec3d4780-6d7d-11ea-9ffe-15f998bad97f.png)
 
 If you have Qt creator installed simply open the `SRC.pro` folder in the `SRC` directory with the QT creator GUI.
