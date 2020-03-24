@@ -40,11 +40,43 @@ To sort the image files simply click on one of the button options above the file
 
 `Date (DSC)` will sort the images by date in descending order.
 
-## Class File Selector
+### Display an image in the image view
 
-## Annotating Image With a Rectangle
+By selecting an image in the image list you can load an image to the display view.
+
+## Class File Selector
+![Class_Broswer](https://user-images.githubusercontent.com/33552991/77383368-a59a1e00-6d7a-11ea-85f9-67682676229e.png)
+
+### Opening a Class File
+
+To open a class file click on the browse button next to the `Classes` label, this should open up the default OS file browser, click on the `.names` file you want to select. A `names` file is simply a text file with text separated by a new line.
+
+### Adding a Class To a File
+
+To add a class to the selected file simply fill the text box next to the `Add` button and click the `Add` button.
+
+### Removing a Class From a File
+
+To remove a class from the selected file select the class you want to remove from the class file list and click on the `Delete` button.
+
+### Sorting Files
+
+To sort the classes simply click on one of the button options above the file list. 
+
+`Name (ASC)` will sort the images by name in ascending order. 
+
+`Name (DSC)` will sort the images by name in descending order.
+
+## Annotating Images With a Rectangle
+![Drawing_Rectangle](https://user-images.githubusercontent.com/33552991/77383379-aaf76880-6d7a-11ea-895a-ec20c387fad8.png)
+
+Make sure your cursor mode is in drawing mode and your shape mode is in rectangle. This can be done by selecting *Label->Mark Object* and *Shape->Rectangle* from the menu window.
+
+While clicking the left button on your mouse simply drag on the area you want to annotate.
 
 ## Labelling a Image
+
+## Editing, Copy Pasting and Removing annotations
 
 ## Annotating Images With Smart Annotate
 
