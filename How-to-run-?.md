@@ -32,4 +32,4 @@ To run the app run the following command in the `BUILD` folder.
 
 ## Running the code using QT creator
 
-If you have QT creator installed simply open the `SRC.pro` folder in the `SRC` directory
+If you have Qt creator installed simply open the `SRC.pro` folder in the `SRC` directory with the QT creator GUI.
