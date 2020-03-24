@@ -2,19 +2,19 @@
 
 - [Image File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#image-file-browser)
 
-- [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#class-file-selector)
+- [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#class-file-selector)
 
-- [Annotating Image With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#annotating-image-with-a-rectangle)
+- [Annotating Image With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-image-with-a-rectangle)
 
-- [Labelling a Image](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#labelling-a-image)
+- [Labelling a Image](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#labelling-a-image)
 
-- [Annotating Image With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#annotating-image-with-smart-annotate)
+- [Annotating Image With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-image-with-smart-annotate)
 
-- [Annotating Image With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#annotating-image-with-smart-annotate)
+- [Annotating Image With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-image-with-smart-annotate)
 
-- [Clearing Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#clearing-annotations-and-labels)
+- [Clearing Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#clearing-annotations-and-labels)
 
-- [Annotation File Selector](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F/_edit#annotation-file-selector)
+- [Annotation File Selector](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotation-file-selector)
 
 
 ## Image File Browser
