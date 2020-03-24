@@ -15,6 +15,14 @@ Don't like reading watch our [video]() tutorial
 
 - [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#class-file-selector)
 
+    - [Opening a Class File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#display-an-image-in-the-image-view)
+
+    - [Adding a Class To a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#adding-a-class-to-a-file)
+
+    - [Removing a Class From a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#removing-a-class-from-a-file)
+
+    - [Sorting Classes](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#sorting-classes)
+
 - [Annotating Images With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-a-rectangle)
 
 - [Labelling Images](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#labelling-a-image)
