@@ -26,11 +26,11 @@ To open a folder using the image file browser simply click the browse button nex
 
 ### Searching for a file
 
-Simply input the name of the file you want to search for in the text box to the left of the `Search` button and after that's done simple click the `Search` button. To restore all files in the file list simply click `Restore` button.
+Simply input the name of the file you want to search for in the text box to the left of the `Search` button and after that's done simply click the `Search` button. To restore all files in the file list click the `Restore` button.
 
 ### Sorting Files
 
-To sort files simply click on one of the button options above the file list. 
+To sort the image files simply click on one of the button options above the file list. 
 
 `Name (ASC)` will sort the images by name in ascending order. 
 
