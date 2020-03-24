@@ -72,7 +72,7 @@ To add a class to the selected file simply fill the text box next to the `Add` b
 
 To remove a class from the selected file select the class you want to remove from the class file list and click on the `Delete` button.
 
-### Sorting Files
+### Sorting Classes
 
 To sort the classes simply click on one of the button options above the file list. 
 
