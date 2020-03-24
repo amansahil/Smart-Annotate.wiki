@@ -7,7 +7,7 @@ If you don't have a `BUILD` folder in the root directory run the following comma
 ```shell
 mkdir BUILD
 ```
-To build the binaries run the following commands in the `BUILD` folder.
+To build the binaries run the following commands.
 
 ```shell
 cd BUILD
