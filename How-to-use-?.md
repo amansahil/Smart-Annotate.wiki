@@ -4,6 +4,15 @@ Don't like reading watch our [video]() tutorial
 
 - [Image File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#image-file-browser)
 
+    - [Opening a Folder](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#opening-a-folder)
+
+    - [Searching for a file](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#searching-for-a-file)
+
+    - [Sorting Files](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#sorting-files)
+
+    - [Display an image in the image view](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#display-an-image-in-the-image-view)
+
+
 - [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#class-file-selector)
 
 - [Annotating Images With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-a-rectangle)
@@ -15,6 +24,8 @@ Don't like reading watch our [video]() tutorial
 - [Annotating Images With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-click)
 
 - [Clearing Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#clearing-annotations-and-labels)
+
+- [Working With Multiple Files And Folders](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#working-with-multiple-files-and-folders)
 
 - [Annotation File Selector](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotation-file-selector)
 
