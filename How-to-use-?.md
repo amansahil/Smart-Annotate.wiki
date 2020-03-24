@@ -91,7 +91,7 @@ To sort the classes simply click on one of the button options above the file lis
 ## Annotating Images With a Rectangle
 ![Drawing_Rectangle](https://user-images.githubusercontent.com/33552991/77383379-aaf76880-6d7a-11ea-895a-ec20c387fad8.png)
 
-Make sure your cursor mode is in drawing mode and your shape mode is in rectangle. This can be done by selecting *Label->Mark Object* and *Shape->Rectangle* from the menu window.
+Make sure your cursor mode is in drawing mode and your shape mode is on rectangle. This can be done by selecting *Label->Mark Object* and *Shape->Rectangle* from the menu window.
 
 While clicking the left button on your mouse simply drag on the area you want to annotate.
 
