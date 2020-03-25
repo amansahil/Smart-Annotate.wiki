@@ -1,4 +1,4 @@
-Please ensure all software requirements are metioned on the [Quick Start](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#quick-start) section of the contribution guide are met.
+Please ensure all software requirements are mentioned on the [Quick Start](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#quick-start) section of the contribution guide are met.
 
 ## Running the code using the terminal
 ### Building binaries
@@ -7,7 +7,7 @@ If you don't have a `BUILD` folder in the root directory run the following comma
 ```shell
 mkdir BUILD
 ```
-To build the binaries run the following commands.
+To build the binaries run the following command for Linux. If you are compiling for another OS please change the `spec` argument (As you can see below this is for `linux-g++`).
 
 ```shell
 cd BUILD
@@ -33,4 +33,4 @@ To run the app run the following command in the `BUILD` folder.
 ## Running the code using QT creator
 ![Open](https://user-images.githubusercontent.com/33552991/77384686-ec3d4780-6d7d-11ea-9ffe-15f998bad97f.png)
 
-If you have Qt creator installed simply open the `SRC.pro` folder in the `SRC` directory with the QT creator GUI.
+If you have Qt creator installed simply open the `SRC.pro` the folder in the `SRC` directory with the QT creator GUI.
