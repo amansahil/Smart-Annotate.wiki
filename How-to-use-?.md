@@ -27,6 +27,8 @@ Don't like reading watch our [video]() tutorial
 
 - [Labelling Images](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#labelling-a-image)
 
+- [Editing, Copy Pasting and Removing annotations and labels]()
+
 - [Annotating Images With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-annotate)
 
 - [Annotating Images With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-click)
@@ -102,7 +104,26 @@ Make sure your cursor mode is on adding text mode. This can be done by selecting
 
 Select a text from the classes file list, then simply click on the area on the image you want to add the text.  
 
-## Editing, Copy Pasting and Removing annotations
+## Editing, Copy Pasting and Removing annotations and labels
+
+Make sure your cursor mode is on select mode. This can be done by selecting *Label->Select* from the menu window.
+
+### Editing
+
+To **resize** an annotation point the cursor to the grey points on the various points of the rectangle, then click and drag the points around till you cover the area you desire with annotation.
+
+To **move** an annotation or label, click anywhere inside it and once selected click and drag the object anywhere you want. You can also deselect an object by left clicking anywhere on the image.
+
+### Copy, pasting
+
+To copy and past an annotation or label select an object and once selected right click to open the context menu. You can press copy to copy to the clipboard, you can dismiss the clipboard by left clicking anywhere on the image, you can also deselect an object the same way.Once you have copied an object you can right click to open the context menu again and click on paste to paste the object wherever you want.
+
+You can also use keyboard shortcuts, such as Ctrl+C to copy and Ctrl+V to paste. For mac users instead of Ctrl it is the Command key. You can also you the options available under the edit section in the menu window to do the same.  
+
+### Removing
+
+To delete an annotation or label select an object and once selected right click to open the context menu and click delete.
+
 
 ## Annotating Images With Smart Annotate
 
