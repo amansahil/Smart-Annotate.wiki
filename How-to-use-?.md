@@ -27,7 +27,14 @@ Don't like reading watch our [video]() tutorial
 
 - [Labelling Images](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#labelling-a-image)
 
-- [Editing, Copy Pasting and Removing annotations and labels]()
+- [Editing, Copy Pasting and Removing annotations and labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#editing-copy-pasting-and-removing-annotations-and-labels)
+
+    - [Editing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#editing)
+
+    - [Copy, pasting](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#copy-pasting)
+
+    - [Removing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#removing)
+
 
 - [Annotating Images With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-annotate)
 
