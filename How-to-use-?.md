@@ -117,6 +117,8 @@ Make sure your cursor mode is on select mode. This can be done by selecting *Lab
 
 ### Editing
 
+![Editing_Object](https://user-images.githubusercontent.com/33552991/77618176-ba6ae300-6f2d-11ea-8418-b26a9069ed3c.png)
+
 To **resize** an annotation point the cursor to the grey points on the various points of the rectangle, then click and drag the points around till you cover the area you desire with annotation.
 
 To **move** an annotation or label, click anywhere inside it and once selected click and drag the object anywhere you want. You can also deselect an object by left clicking anywhere on the image.
