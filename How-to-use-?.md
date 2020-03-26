@@ -98,6 +98,10 @@ While clicking the left button on your mouse simply drag on the area you want to
 ## Labelling a Image
 ![Adding_Text](https://user-images.githubusercontent.com/33552991/77387022-29a4d380-6d84-11ea-8604-47b07260c879.png)
 
+Make sure your cursor mode is on adding text mode. This can be done by selecting *Label->Add Text* from the menu window. Additionally, ensure you have the classes file open to be able to select a text you want to add to the image.
+
+Select a text from the classes file list, then simply click on the area on the image you want to add the text.  
+
 ## Editing, Copy Pasting and Removing annotations
 
 ## Annotating Images With Smart Annotate
