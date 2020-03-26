@@ -131,6 +131,7 @@ You can also use keyboard shortcuts, such as Ctrl+C to copy and Ctrl+V to paste.
 
 To delete an annotation or label select an object and once selected right click to open the context menu and click delete.
 
+You can also use also use the delete key to delete an annotation or label. You can also you the options available under the edit section in the menu window to do the same.
 
 ## Annotating Images With Smart Annotate
 
