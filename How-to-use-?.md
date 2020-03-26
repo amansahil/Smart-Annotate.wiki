@@ -40,7 +40,7 @@ Don't like reading watch our [video]() tutorial
 
 - [Annotating Images With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-click)
 
-- [Clearing Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#clearing-annotations-and-labels)
+- [Clearing All Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#clearing-all-annotations-and-labels)
 
 - [Working With Multiple Files And Folders](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#working-with-multiple-files-and-folders)
 
@@ -148,7 +148,10 @@ You can move, copy-paste and delete the annotation like any other.
 
 ## Annotating Images With Smart Click
 
-## Clearing Annotations And Labels
+## Clearing All Annotations And Labels
+![Clear_Image](https://user-images.githubusercontent.com/33552991/77620932-564b1d80-6f33-11ea-9601-263d6195846a.png)
+
+To clear all annotations and labels on an image click on the clear button on the right hand corner of the image viewer.
 
 ## Working With Multiple Files And Folders
 
