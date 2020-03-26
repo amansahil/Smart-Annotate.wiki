@@ -151,7 +151,7 @@ You can move, copy-paste and delete the annotation like any other.
 ## Clearing All Annotations And Labels
 ![Clear_Image](https://user-images.githubusercontent.com/33552991/77620932-564b1d80-6f33-11ea-9601-263d6195846a.png)
 
-To clear all annotations and labels on an image click on the clear button on the right hand corner of the image viewer.
+To clear all annotations and labels on an image, click on the clear button on the right hand corner of the image viewer.
 
 ## Working With Multiple Files And Folders
 
