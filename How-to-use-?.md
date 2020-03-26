@@ -138,6 +138,14 @@ You can also use also use the delete key to delete an annotation or label. You c
 
 ## Annotating Images With Smart Annotate
 
+![Smart_Annotate](https://user-images.githubusercontent.com/33552991/77619085-606b1d00-6f2f-11ea-8a10-b99f4f8684c0.png)
+
+Smart annotate is a really powerful tool that lets you annotate images with extreme precession. Make sure your cursor mode is in drawing mode and your shape mode is on Smart Annotate. This can be done by selecting *Label->Mark Object* and *Shape->Smart Annotate* from the menu window.
+
+Simply click and draw over the area you want to annotate, when you are close to the end you can simply release the cursor to auto-complete the annotation. This feature better with styluses and drawing tablets.
+
+You can move, copy-paste and delete the annotation like any other.
+
 ## Annotating Images With Smart Click
 
 ## Clearing Annotations And Labels
