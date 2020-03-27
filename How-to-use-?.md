@@ -148,6 +148,16 @@ You can move, copy-paste and delete the annotation like any other.
 
 ## Annotating Images With Smart Click
 
+![Smart_Click](https://user-images.githubusercontent.com/33552991/77807089-9e2a8b80-707e-11ea-8b81-182b6f952137.png)
+
+Smart click is another really power feature that lets you annotate images with good precession and generate a smaller `annotations` file. Make sure your cursor mode is in drawing mode and your shape mode is on Smart Click. This can be done by selecting *Label->Mark Object* and *Shape->Smart Click* from the menu window.
+
+Click over the area you want to annotate that will later connect to form a polygon. Once you are done covering the area you want to annotate, click the connect button on top of the image viewer to connect the points. You can alternatively click clear points to clear all points. 
+
+To edit individual points, change the cursor mode to Select Mode then you can move and delete the point like any other object.
+
+You can move, copy-paste and delete the annotation like any other.
+
 ## Clearing All Annotations And Labels
 ![Clear_Image](https://user-images.githubusercontent.com/33552991/77620932-564b1d80-6f33-11ea-9601-263d6195846a.png)
 
