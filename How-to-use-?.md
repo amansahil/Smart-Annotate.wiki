@@ -122,19 +122,19 @@ Make sure your cursor mode is on select mode. This can be done by selecting *Lab
 
 To **resize** an annotation point the cursor to the grey points on the various points of the rectangle, then click and drag the points around till you cover the area you desire with annotation.
 
-To **move** an annotation or label, click anywhere inside it and once selected click and drag the object anywhere you want. You can also deselect an object by left clicking anywhere on the image.
+To **move** an annotation or label, click anywhere inside it and once selected click and drag the object anywhere you want. You can also deselect an object by left-clicking anywhere on the image.
 
 ### Copy, pasting
 
-To copy and past an annotation or label select an object and once selected right click to open the context menu. You can press copy to copy to the clipboard, you can dismiss the clipboard by left clicking anywhere on the image, you can also deselect an object the same way.Once you have copied an object you can right click to open the context menu again and click on paste to paste the object wherever you want.
+To copy and paste an annotation or label select an object and once selected right-click to open the context menu. You can press copy to copy to the clipboard, you can dismiss the clipboard by left-clicking anywhere on the image, you can also deselect an object the same way. Once you have copied an object you can right-click to open the context menu again and click on paste to paste the object wherever you want.
 
-You can also use keyboard shortcuts, such as Ctrl+C to copy and Ctrl+V to paste. For mac users instead of Ctrl it is the Command key. You can also you the options available under the edit section in the menu window to do the same.  
+You can also use keyboard shortcuts, such as Ctrl+C to copy and Ctrl+V to paste. For mac users instead of Ctrl, it is the Command key. You can also you the options available under the edit section in the menu window to do the same.  
 
 ### Removing
 
-To delete an annotation or label select an object and once selected right click to open the context menu and click delete.
+To delete an annotation or label select an object and once selected right-click to open the context menu and click delete.
 
-You can also use also use the delete key to delete an annotation or label. You can also you the options available under the edit section in the menu window to do the same.
+You can also use the delete key to delete an annotation or label. You can also you the options available under the edit section in the menu window to do the same.
 
 ## Annotating Images With Smart Annotate
 
@@ -151,7 +151,7 @@ You can move, copy-paste and delete the annotation like any other.
 ## Clearing All Annotations And Labels
 ![Clear_Image](https://user-images.githubusercontent.com/33552991/77620932-564b1d80-6f33-11ea-9601-263d6195846a.png)
 
-To clear all annotations and labels on an image, click on the clear button on the right hand corner of the image viewer.
+To clear all annotations and labels on an image, click on the clear button on the right-hand corner of the image viewer.
 
 ## Working With Multiple Files And Folders
 
