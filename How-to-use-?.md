@@ -170,4 +170,4 @@ To work with  multiple files use the image file list to switch the file you are 
 
 ## Annotation File Selector
 
-![annotations](https://user-images.githubusercontent.com/33552991/77810219-552d0400-708b-11ea-8f6e-4f25335c1617.png)
+![annotations](https://user-images.githubusercontent.com/33552991/77810309-bead1280-708b-11ea-9c14-42ba05d2a3c2.png)
