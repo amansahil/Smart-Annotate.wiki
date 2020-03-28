@@ -150,7 +150,7 @@ You can move, copy-paste and delete the annotation like any other.
 
 ![Smart_Click](https://user-images.githubusercontent.com/33552991/77809745-07170100-7089-11ea-91a6-78bbee532642.png)
 
-Smart click is another really power feature that lets you annotate images with good precession and generate a smaller `annotations` file. Make sure your cursor mode is in drawing mode and your shape mode is on Smart Click. This can be done by selecting *Label->Mark Object* and *Shape->Smart Click* from the menu window.
+Smart click is another really powerful feature that lets you annotate images with good precession and generate a smaller `annotations` file. Make sure your cursor mode is in drawing mode and your shape mode is on Smart Click. This can be done by selecting *Label->Mark Object* and *Shape->Smart Click* from the menu window.
 
 Click over the area you want to annotate that will later connect to form a polygon. Once you are done covering the area you want to annotate, click the connect button on top of the image viewer to connect the points. You can alternatively click clear points to clear all points. 
 
@@ -166,13 +166,13 @@ To clear all annotations and labels on an image, click on the clear button on th
 ## Working With Multiple Files And Folders
 ![multiple_files](https://user-images.githubusercontent.com/33552991/77809781-388fcc80-7089-11ea-95b1-6c89a738ebfc.png)
 
-To work with  multiple files use the image file list to switch the file you are working with. You can also work with multiple folders by simply opening another folder with the browse option. All your work from the current session or the annotation file will remain on the image.
+To work with multiple files use the image file list to switch the file you are working with. You can also work with multiple folders by simply opening another folder with the browse option. All your work from the current session or the annotation file will remain on the image.
 
 ## Annotation File Selector
 
 ![annotations](https://user-images.githubusercontent.com/33552991/77810309-bead1280-708b-11ea-9c14-42ba05d2a3c2.png)
 
-To save all your work click the save button, this will open the default file explorer of your OS to help you save your file. To open an existing annotations file click on the browse button next to the Annotation File label, then using the file explorer open you annotations file. Your work is auto-saved every thirty seconds if you have an annotations file opened
+To save all your work click the save button, this will open the default file explorer of your OS to help you save your file. To open an existing annotations file click on the browse button next to the Annotation File label, then using the file explorer open your annotation file. Your work is auto-saved every thirty seconds if you have an annotations file opened
 
 **Tip 1**: Save or open an empty annotation file to auto-save your work every thirty seconds to be on the safe side.
 
