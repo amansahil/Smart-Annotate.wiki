@@ -1,6 +1,6 @@
 Welcome to the Smart annotate wiki! Smart annotate is a simple lightweight dataset labelling tool made with QT and C++. In the wiki pages section of this page, you have links to pages that have everything for you from getting started on using the app to contributing to the app.
 
-![app](https://user-images.githubusercontent.com/33552991/74864431-76415d00-5347-11ea-9cfe-8c73fa1c44ea.png)
+![Software](https://user-images.githubusercontent.com/33552991/77820444-520d3480-70da-11ea-9865-a837eef14c30.png)
 
 # Wiki Pages
 
