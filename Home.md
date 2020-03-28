@@ -12,8 +12,8 @@ Welcome to the Smart annotate wiki! Smart annotate is a simple lightweight datas
 
 [Code Style Guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Style-Guide)
 
-[Software Architecture]()
+[Software Architecture](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Software-Architecture)
 
-[Test Plan]()
+[Test Plan](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Test-Plan)
 
 [Roadmap](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Roadmap)
