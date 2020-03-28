@@ -171,3 +171,5 @@ To work with  multiple files use the image file list to switch the file you are 
 ## Annotation File Selector
 
 ![annotations](https://user-images.githubusercontent.com/33552991/77810309-bead1280-708b-11ea-9c14-42ba05d2a3c2.png)
+
+To save all your work click the save button, this will open the default file explorer of your OS. To open an existing annotations file click on the browse button next to the Annotation File label, then using the file explorer open you annotations file.
