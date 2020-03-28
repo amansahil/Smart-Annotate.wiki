@@ -148,7 +148,7 @@ You can move, copy-paste and delete the annotation like any other.
 
 ## Annotating Images With Smart Click
 
-![Smart_Click](https://user-images.githubusercontent.com/33552991/77807089-9e2a8b80-707e-11ea-8b81-182b6f952137.png)
+![Smart_Click](https://user-images.githubusercontent.com/33552991/77809745-07170100-7089-11ea-91a6-78bbee532642.png)
 
 Smart click is another really power feature that lets you annotate images with good precession and generate a smaller `annotations` file. Make sure your cursor mode is in drawing mode and your shape mode is on Smart Click. This can be done by selecting *Label->Mark Object* and *Shape->Smart Click* from the menu window.
 
@@ -164,6 +164,7 @@ You can move, copy-paste and delete the annotation like any other.
 To clear all annotations and labels on an image, click on the clear button on the right-hand corner of the image viewer.
 
 ## Working With Multiple Files And Folders
+
 
 ## Annotation File Selector
 
