@@ -4,9 +4,9 @@ Welcome to the Smart annotate wiki! Smart annotate is a simple lightweight datas
 
 # Wiki Pages
 
-[How to use ?](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F)
-
 [How to run ?](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-run-%3F)
+
+[User Manual](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual)
 
 [Code Contribution and Maintenance Guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide)
 
