@@ -164,7 +164,9 @@ You can move, copy-paste and delete the annotation like any other.
 To clear all annotations and labels on an image, click on the clear button on the right-hand corner of the image viewer.
 
 ## Working With Multiple Files And Folders
+![multiple_files](https://user-images.githubusercontent.com/33552991/77809781-388fcc80-7089-11ea-95b1-6c89a738ebfc.png)
 
+To work with  multiple files use the image file list to switch the file you are working with. You can also work with multiple folders by simply opening another folder with browse option. All your work from the current session or the annotation file will remain on the image.
 
 ## Annotation File Selector
 
