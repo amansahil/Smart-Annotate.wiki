@@ -7,7 +7,7 @@ If you don't have a `BUILD` folder in the root directory run the following comma
 ```shell
 mkdir BUILD
 ```
-To build the binaries run the following command for Linux. If you are compiling for another OS please change the `spec` argument (As you can see below, this is for `linux-g++`).
+To build the binaries run the following command for `Linux`. If you are compiling for another OS please change the `spec` argument (As you can see below, this is for `linux-g++`).
 
 ```shell
 cd BUILD
