@@ -1,4 +1,4 @@
-Don't like reading watch our [video]() tutorial
+Don't like reading watch our [video](https://www.youtube.com/watch?v=CyGLQRQBEuA) tutorial
 
 ## Contents
 
