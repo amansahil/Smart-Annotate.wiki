@@ -2,49 +2,49 @@ Don't like reading watch our [video]() tutorial
 
 ## Contents
 
-- [Image File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#image-file-browser)
+- [Image File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#image-file-browser)
 
-    - [Opening a Folder](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#opening-a-folder)
+    - [Opening a Folder](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#opening-a-folder)
 
-    - [Searching for a file](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#searching-for-a-file)
+    - [Searching for a file](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#searching-for-a-file)
 
-    - [Sorting Files](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#sorting-files)
+    - [Sorting Files](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#sorting-files)
 
-    - [Display an image in the image view](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#display-an-image-in-the-image-view)
+    - [Display an image in the image view](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#display-an-image-in-the-image-view)
 
 
-- [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#class-file-selector)
+- [Class File Browser](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#class-file-selector)
 
-    - [Opening a Class File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#display-an-image-in-the-image-view)
+    - [Opening a Class File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#display-an-image-in-the-image-view)
 
-    - [Adding a Class To a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#adding-a-class-to-a-file)
+    - [Adding a Class To a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#adding-a-class-to-a-file)
 
-    - [Removing a Class From a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#removing-a-class-from-a-file)
+    - [Removing a Class From a File](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#removing-a-class-from-a-file)
 
     - [Sorting Classes](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#sorting-classes)
 
-- [Annotating Images With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-a-rectangle)
+- [Annotating Images With a Rectangle](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#annotating-images-with-a-rectangle)
 
-- [Labelling Images](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#labelling-a-image)
+- [Labelling Images](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#labelling-a-image)
 
 - [Editing, Copy Pasting and Removing annotations and labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#editing-copy-pasting-and-removing-annotations-and-labels)
 
-    - [Editing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#editing)
+    - [Editing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#editing)
 
-    - [Copy, pasting](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#copy-pasting)
+    - [Copy, pasting](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#copy-pasting)
 
-    - [Removing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#removing)
+    - [Removing](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#removing)
 
 
-- [Annotating Images With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-annotate)
+- [Annotating Images With Smart Annotate](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#annotating-images-with-smart-annotate)
 
-- [Annotating Images With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotating-images-with-smart-click)
+- [Annotating Images With Smart Click](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#annotating-images-with-smart-click)
 
-- [Clearing All Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#clearing-all-annotations-and-labels)
+- [Clearing All Annotations And Labels](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#clearing-all-annotations-and-labels)
 
-- [Working With Multiple Files And Folders](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#working-with-multiple-files-and-folders)
+- [Working With Multiple Files And Folders](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#working-with-multiple-files-and-folders)
 
-- [Annotation File Selector](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/How-to-use-%3F#annotation-file-selector)
+- [Annotation File Selector](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/User-Manual#annotation-file-selector)
 
 
 ## Image File Browser
