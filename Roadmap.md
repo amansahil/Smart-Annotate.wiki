@@ -7,7 +7,7 @@ Here are some features and improvements we are planning to add to Smart Annotate
 
 ### UX Improvements
 
-- Remove need for Cursor Modes
+- Remove the need for Cursor Modes
 
 ### UI Improvements
 
@@ -19,7 +19,7 @@ Here are some features and improvements we are planning to add to Smart Annotate
 
 ### Improve Smart Click
 
-- Annotate based on a combination of pixel destiny and near neighbour ellipses
+- Annotate based on a combination of pixel destiny and nearest neighbour ellipses
 
 ### Code Improvements
 
