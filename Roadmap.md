@@ -15,13 +15,13 @@ Here are some features and improvements we are planning to add to Smart Annotate
 
 ### Improve Smart Annotate
 
-- Annoate based on pixel destiny instead of shortest distance
+- Annotate based on pixel destiny instead of the shortest distance
 
-### Imporve Smart Click
+### Improve Smart Click
 
-- Annoate based on a combination of pixel destiny and near neighbour ellipses
+- Annotate based on a combination of pixel destiny and near neighbour ellipses
 
 ### Code Improvements
 
-- Improve clipboard functionality code design
+- Improve clipboard implementations 
 
