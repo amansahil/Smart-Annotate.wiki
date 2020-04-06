@@ -23,5 +23,5 @@ Here are some features and improvements we are planning to add to Smart Annotate
 
 ### Code Improvements
 
-- Improve clipboard implementations 
+- Improve clipboard implementation
 
