@@ -1,4 +1,4 @@
-Please ensure all software requirements that are mentioned on the [Quick Start](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#quick-start) section of the [contribution guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide) are met.
+Please ensure all software requirements that are mentioned on the [Quick Start](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#quick-start) section of the [Contribution Guide](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide) are met.
 
 ## Running the code using the terminal
 ### Building binaries
