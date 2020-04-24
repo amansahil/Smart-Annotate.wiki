@@ -112,4 +112,65 @@ The order obtained from this is then passed back to the labeller and displayed t
 
 Alternatively, if the listing in the pane was empty, then no sort occurs, and the user is informed of this via an appropriate error message. 
 
+### Sequence Diagram 4
+
+![Picture8](https://user-images.githubusercontent.com/33552991/80239481-386af880-8658-11ea-9485-4e8e26d00e2c.png)
+
+In the case that the user wishes to see an image to begin annotation, the user selects an image which forwards the request to the Labeller and thus the LabellerModel. The image file is requested through the hash table to be fed back to the labeller. 
+
+This image file is then forwarded to the ImageEditor which acts as a container for the image and annotation functionality of the system. This is then passed back to the UI where the image is fully displayed to the User. 
+
+### Sequence Diagram 5
+
+![Picture9](https://user-images.githubusercontent.com/33552991/80239568-605a5c00-8658-11ea-9d8d-59d2e81300a2.png)
+
+If the user requests to delete a class from the file pane, upon the delete button being pressed on the UI, the request is forwarded to the Labeller. The Labeller then forwards this to the LabellerModel before requesting that the class to be removed from the Hash Table for the classes. 
+
+The StringDateHash will self-call itself in order to search for and then delete the class. 
+
+If the current class list has been sorted, then the program control enters into the alt block above, wherein StringDateHash will self-call and perform another merge sort to enable the correct order of classes to be displayed to the user.
+
+With the class deleted, the Labeller is Notified which renders the new list to the UI before being displayed finally to the user. 
+
+### Sequence Diagram 6
+
+![Picture10](https://user-images.githubusercontent.com/33552991/80239662-8b44b000-8658-11ea-9697-89b9bbedabbf.png)
+
+When the User requests to annotate the image by pressing on the image to form a point, this is interacted with via the UI. 
+
+A loop block is entered into as the user can press multiple times on the image, this is done to simplify the use of code and the above diagram. The annotation point request is forwarded to the ImageEditor. 
+
+The ImageEditor created a CustomResizer, which is class representation of all the points on the screen for the annotation. With this point created, the point is then rendered to the ImageEditor, the point returned to the Labeller and rendered by the UI to be displayed to the user. 
+
+When the ‘join’ button is pressed by the user, all the points are connected to form the full annotation. This request is forwarded from the user to the Labeller via the UI, with the request for the point positions being forwarded to the ImageEditor. 
+
+The ImageEditor gets all the positions from the CustomResizer(s), before self-calling to join all the points together, with the final full annotation being returned back through to be displayed to the user. 
+
+### Sequence Diagram 7
+
+![Picture11](https://user-images.githubusercontent.com/33552991/80239815-bfb86c00-8658-11ea-8256-f24b5e879113.png)
+
+When an already rendered point is highlighted/ selected by the user, this request is forwarded to the Labeller, through to the ImageEditor. 
+
+The ImageEditor then requests the position (or position’s) of the point selected, before enabling this point to be highlighted, and rendered back to the user via the UI. 
+
+This point can then be manipulated by the user, in this sequence diagram, the user is either deleting or editing/ moving the position of the point annotation. 
+
+To distinguish between the two, there is an alt clause for what the user could possibly do to action. Should the user delete the point, much like before, this request is forwarded through to the CustomResizer, where it will self-call to delete itself, thus deleting the point. 
+This is then displayed to the user by rendering the deletion through the ImageEditor, to the Labeller which then renders this to the UI, displaying it to the user. 
+
+Alternatively, should the user wish to move a point, then the annotation is moved by the user, which then forwards this request to the Labeller. The change in position is recorded, the CustomResizer informed via the ImageEditor, with the CustomResizer then self-calling to update its’ points. These new positions are then returned, through and then the new position displayed to the user. 
+
+### Sequence Diagram 8
+
+![Picture12](https://user-images.githubusercontent.com/33552991/80239906-eb3b5680-8658-11ea-9d7e-a610f4f7c822.png)
+
+The above use-case is for the process of saving the annotation to a .annotation file. It also covers the auto-save feature. 
+
+When the user chooses to save, the request is forwarded from the UI to the Labeller, to the LabellerModel where the saving functionality occurs. 
+
+The save only occurs if a correct file-path is present, in the case this is true, then the LabellerModel will self-call, saving the current annotations to the file, and then this is passed back through to the Labeller and UI to inform the user that the save was successful. 
+In the case that the file path is not valid, then no save occurs, and an error is passed back through and displayed to the user via the UI. 
+
+Alternatively, if the timer has been going for 60 seconds, then the bottom alt clause is entered, wherein the AutoSaveThread class calls the save. This class self-calls to start off the process, this informs the Labeller to save to the file. Doing so then follows the same path as before. The paths are the same but the way they initiate is different. 
 
