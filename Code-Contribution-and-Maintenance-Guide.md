@@ -58,7 +58,7 @@ Ensure the title is clear, short and to the point. In the body of the issue be a
 
 ## Suggesting a feature or enhancement
 
-To suggest a feature or enhancement use the GitHub issue tracker to create a report. Ensure that you have searched similar topics and that there are no duplicate topics pertaining to your suggestion. If it is a small enhancement to the code, simply open a pull request with details on the enhancement in the pull request description (Please follow the [PR guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#pull-requests) when doing so).
+To suggest a feature or enhancement use the GitHub issue tracker to create a report. Ensure that you have searched similar topics and that there are no duplicate topics pertaining to your suggestion. If it is a small enhancement to the code, simply open a pull request with details on the enhancement in the pull request description (Please follow the [PR guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#pull-requests) when doing so).
 
 ### Writing a good suggestion
 
