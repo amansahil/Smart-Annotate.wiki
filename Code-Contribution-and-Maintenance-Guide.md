@@ -68,8 +68,8 @@ When suggesting a feature/enhancement ensure the description is clear. Include w
 
 ### Guidelines
 
-- Ensure you have read the [Commit guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#commit-guidelines) and [Branch guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#branch-guidelines) subsection of this section.
-- Ensure you have followed standards in the [Code Standards](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#code-standards) section
+- Ensure you have read the [Commit guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#commit-guidelines) and [Branch guidelines](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#branch-guidelines) subsection of this section.
+- Ensure you have followed standards in the [Code Standards](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#code-standards) section
 - Ensure cross-platform compatibility for Windows, Ubuntu and Mac
 - Write a descriptive pull request title
 - If there were any UI based changes please include screenshots in the pull request description
@@ -178,7 +178,7 @@ doxygen doxyfile.cfg
 
 ### Guidelines
 
-- Ensure you have read the [Documenting code](https://github.com/amansahil/Group_24_SDI_SOFT20091/blob/master/DOCS/CONTRIBUTION.md#documenting-code) subsection
+- Ensure you have read the [Documenting code](https://github.com/amansahil/Group_24_SDI_SOFT20091/wiki/Code-Contribution-and-Maintenance-Guide#documenting-code) subsection
 - Please add documentation for any new methods or data members
 - Ensure updates to documentation are on separate commit
 
