@@ -160,3 +160,45 @@ The people that will be testing the Unit Testing will be the Software Developer,
 
 In all the methods of testing above, the software tester shall have a specific testing condition when they’re going through every test for each part of the application. They shall test the conditions of the functionality or anything else they would like to test thoroughly and verify. By doing this it shall ensure that the software application will be bug free. There will be some functionalities in the software that will be tested with one or two test cases to ensure that important functionality works as its supposed to. 
 
+# Test Structure
+
+Below are examples of the test structure that are going to be used during the  
+
+## Unit Testing
+
+![Screen Shot 2020-04-24 at 9 33 48 AM](https://user-images.githubusercontent.com/33552991/80192188-b86c7080-860e-11ea-89e8-2cd2e74c56c9.png)
+
+
+## Regression Testing 
+
+![Screen Shot 2020-04-24 at 9 34 36 AM](https://user-images.githubusercontent.com/33552991/80192265-d3d77b80-860e-11ea-89a3-ac3feefbde0c.png)
+
+## User Acceptance Testing
+
+![Screen Shot 2020-04-24 at 9 35 12 AM](https://user-images.githubusercontent.com/33552991/80192336-ea7dd280-860e-11ea-93ce-d7ed184a6936.png)
+
+## Integration Testing
+
+![Screen Shot 2020-04-24 at 9 35 54 AM](https://user-images.githubusercontent.com/33552991/80192443-1600bd00-860f-11ea-8891-871558be87e0.png)
+
+## System Testing
+
+![Screen Shot 2020-04-24 at 9 37 27 AM](https://user-images.githubusercontent.com/33552991/80192522-3c265d00-860f-11ea-8e94-af6956315b1f.png)
+
+# Test Deliverables
+
+![Screen Shot 2020-04-24 at 9 39 03 AM](https://user-images.githubusercontent.com/33552991/80192669-742da000-860f-11ea-98e8-5e9876ae128a.png)
+
+# Defect Mangement
+
+![Screen Shot 2020-04-24 at 9 39 48 AM](https://user-images.githubusercontent.com/33552991/80192733-8d365100-860f-11ea-83d6-bb0935c1a6bd.png)
+
+# Software Requirements
+
+The Smart Annotate will contain a few features that it will have such as the ones below
+
+![Screen Shot 2020-04-24 at 9 40 45 AM](https://user-images.githubusercontent.com/33552991/80192837-b48d1e00-860f-11ea-9e87-2d66ea967b5c.png)
+
+Here below are the descriptions of the modules
+
+![Screen Shot 2020-04-24 at 9 42 10 AM](https://user-images.githubusercontent.com/33552991/80192944-e1d9cc00-860f-11ea-8f09-244df299edea.png)
