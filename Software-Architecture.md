@@ -170,7 +170,8 @@ The above use-case is for the process of saving the annotation to a .annotation 
 When the user chooses to save, the request is forwarded from the UI to the Labeller, to the LabellerModel where the saving functionality occurs. 
 
 The save only occurs if a correct file-path is present, in the case this is true, then the LabellerModel will self-call, saving the current annotations to the file, and then this is passed back through to the Labeller and UI to inform the user that the save was successful. 
+
 In the case that the file path is not valid, then no save occurs, and an error is passed back through and displayed to the user via the UI. 
 
-Alternatively, if the timer has been going for 60 seconds, then the bottom alt clause is entered, wherein the AutoSaveThread class calls the save. This class self-calls to start off the process, this informs the Labeller to save to the file. Doing so then follows the same path as before. The paths are the same but the way they initiate is different. 
+Alternatively, if the timer has been going for 30 seconds, then the bottom alt clause is entered, wherein the AutoSaveThread class calls the save. This class self-calls to start off the process, this informs the Labeller to save to the file. Doing so then follows the same path as before. The paths are the same but the way they initiate is different. 
 
