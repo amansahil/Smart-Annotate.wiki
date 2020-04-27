@@ -1,0 +1,1 @@
+This page has been moved to: [https://github.com/amansahil/Smart-Annotate/wiki/User-Manual](https://github.com/amansahil/Smart-Annotate/wiki/User-Manual)
